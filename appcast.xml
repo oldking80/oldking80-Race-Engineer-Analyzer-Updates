@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>RaceEngineerAnalyzer.Ams2Logger Updates</title>
+    <link>https://github.com/oldking80/Race-Engineer-Analyzer-Tool/releases</link>
+    <description>Official update feed for RaceEngineerAnalyzer.Ams2Logger</description>
+    <language>en</language>
+    <item>
+      <title>1.0.1</title>
+      <pubDate>Wed, 08 Apr 2026 15:03:48 GMT</pubDate>
+      <enclosure url="https://github.com/oldking80/Race-Engineer-Analyzer-Tool/releases/download/v1.0.1/RaceEngineerAnalyzer.Ams2Logger-1.0.1-win-x64.zip" length="66054884" type="application/octet-stream" sparkle:version="1.0.1" sparkle:shortVersionString="1.0.1" />
+    </item>
+    <item>
+      <title>1.0.0</title>
+      <pubDate>Wed, 08 Apr 2026 20:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/oldking80/Race-Engineer-Analyzer-Tool/releases/download/v1.0.0/RaceEngineerAnalyzer.Ams2Logger-1.0.0-win-x64.zip" sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" length="1" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
